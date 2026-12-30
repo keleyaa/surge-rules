@@ -1,6 +1,6 @@
 # hoyoverse — HoYoverse / Genshin Impact Global / ZZZ
-# 自动生成于 2026-12-29 03:32 UTC
-# 域名数: 9
+# 自动生成于 2026-12-30 01:48 UTC
+# 域名数: 10
 # 上游源:
 #   - v2fly/domain-list-community/data/hoyoverse
 #
@@ -8,6 +8,7 @@
 DOMAIN-SUFFIX,genshinimpact.com
 DOMAIN-SUFFIX,honkaiimpact3.com
 DOMAIN-SUFFIX,honkaistarrail.com
+DOMAIN-SUFFIX,starrails.com
 DOMAIN-SUFFIX,hoyo.link
 DOMAIN-SUFFIX,hoyolab.com
 DOMAIN-SUFFIX,hoyoverse.com

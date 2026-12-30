@@ -1,6 +1,6 @@
 # mihoyo — miHoYo / 原神 / 崩坏3 / 崩坏：星穹铁道
-# 自动生成于 2026-12-29 03:32 UTC
-# 域名数: 25
+# 自动生成于 2026-12-30 01:48 UTC
+# 域名数: 26
 # 上游源:
 #   - v2fly/domain-list-community/data/mihoyo
 #
@@ -8,6 +8,7 @@
 DOMAIN-SUFFIX,genshinimpact.com
 DOMAIN-SUFFIX,honkaiimpact3.com
 DOMAIN-SUFFIX,honkaistarrail.com
+DOMAIN-SUFFIX,starrails.com
 DOMAIN-SUFFIX,hoyo.link
 DOMAIN-SUFFIX,hoyolab.com
 DOMAIN-SUFFIX,hoyoverse.com
