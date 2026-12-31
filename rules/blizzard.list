@@ -1,6 +1,6 @@
 # blizzard — Battle.net / WoW / OW / Diablo / Hearthstone
-# 自动生成于 2026-12-30 01:48 UTC
-# 域名数: 27
+# 自动生成于 2026-12-31 01:32 UTC
+# 域名数: 28
 # 上游源:
 #   - v2fly/domain-list-community/data/blizzard
 #   - 手动维护补充
@@ -9,6 +9,7 @@
 DOMAIN-SUFFIX,blizzard.com
 DOMAIN-SUFFIX,blizzardgearstore.com
 DOMAIN-SUFFIX,blz-contentstack.com
+DOMAIN-SUFFIX,blzstatic.com
 DOMAIN-SUFFIX,battle.net
 DOMAIN,blizzard.nefficient.co.kr
 DOMAIN,blzddist1-a.akamaihd.net

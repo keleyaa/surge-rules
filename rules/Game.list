@@ -1,12 +1,13 @@
 # Game — 全平台游戏规则合集
-# 自动生成于 2026-12-30 01:48 UTC
-# 包含 17 个平台, 778 条规则
+# 自动生成于 2026-12-31 01:33 UTC
+# 包含 17 个平台, 779 条规则
 # 由各平台独立规则文件合并而来
 #
 # 用法: RULE-SET,<URL>,Proxy
 DOMAIN-SUFFIX,blizzard.com
 DOMAIN-SUFFIX,blizzardgearstore.com
 DOMAIN-SUFFIX,blz-contentstack.com
+DOMAIN-SUFFIX,blzstatic.com
 DOMAIN-SUFFIX,battle.net
 DOMAIN,blizzard.nefficient.co.kr
 DOMAIN,blzddist1-a.akamaihd.net
